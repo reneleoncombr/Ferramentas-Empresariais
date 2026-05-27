@@ -1,0 +1,6 @@
+{
+  "name": "Buscador de Leads e CRM",
+  "description": "Busque negócios locais via Google Maps, colete informações e canais sociais de forma inteligente, enriqueça leads com IA e gerencie propostas em um CRM unificado.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
